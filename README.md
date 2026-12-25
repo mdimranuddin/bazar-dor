@@ -61,3 +61,9 @@ Open http://localhost:3000
 ## 📡 Data Source
 
 Product and category data come from the Programming Hero BazarDor API. A saved copy of the data is included as a fallback in case the API is rate-limited.
+
+## 👨‍💻 Author
+
+**Mohammad Imran Uddin**                           
+
+🐙 [GitHub](https://github.com/mdimranuddin) · 💼 [LinkedIn](https://www.linkedin.com/in/mohammadimranuddin) · 🌐 [Portfolio](https://mdimranuddin.vercel.app)
