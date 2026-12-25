@@ -65,13 +65,6 @@ BazarDor is a price tracking website for everyday essentials in Bangladesh, such
 - Bengali font, Bengali digits and a Bangla date in the navbar
 - Skeleton loaders, toasts and a friendly 404 page
 
-## 👥 Access
-
-| Visitor | Access |
-|---|---|
-| 🌍 Guest | Home, categories, sign in, sign up |
-| 🙋 Logged-in user | Everything above plus product details, profile and name update |
-
 ## 🛠️ Tech Stack
 
 | Area | Technology |
